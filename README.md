@@ -85,7 +85,7 @@ Key parameters:
 
 | Flag | Default | Notes |
 |------|---------|-------|
-| `-z` | -2.0 | Z-score threshold. Use -1.4 for plant/fish genomes with broader variance distributions. Less negative = more permissive. |
+| `-z` | -2.0 | Z-score threshold. Use -1.4 for plant genomes with broader variance distributions. Less negative = more permissive. |
 | `-g` | 50000 | Merge adjacent regions within this many bp. Consolidates fragmented centromere calls. |
 | `-m` | 10000 | Minimum region length in bp. |
 | `-p` | 50.0 | PELT penalty. Higher = fewer, larger segments. |
@@ -152,7 +152,7 @@ nohup python3 scripts/search_sat_db.py \
 #   species_name_sat_windows.bed   — 100 kb windowed coverage: chrom start end sat_id n_hits cov_bp cov_frac
 ```
 
-Use `nohup` for whole-genome searches — BLASTing against a large genome takes 15–30 minutes. Monitor with `tail -f species_name_sat_search.log`.
+BLASTing against a large genome takes 15–30 minutes. Monitor with `tail -f species_name_sat_search.log`.
 
 ### 5. Visualise
 
