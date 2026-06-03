@@ -1,0 +1,10 @@
+[package]
+name = "fw_regions"
+version = "0.1.0"
+edition = "2021"
+description = "Detect low-complexity regions from fasta_windows entropy BED output using PELT changepoint detection."
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["cargo"] }
+pelt = "0.3"
