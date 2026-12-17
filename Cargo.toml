@@ -2,6 +2,7 @@
 name = "fw_regions"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "Detect low-complexity regions from fasta_windows entropy BED output using PELT changepoint detection."
 
 [dependencies]

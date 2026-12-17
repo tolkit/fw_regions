@@ -2,6 +2,10 @@
 
 Detects low-complexity genomic regions (centromeres, telomeres, satellite arrays) from [fasta_windows](https://github.com/tolkit/fasta_windows) entropy output, then optionally builds and searches a persistent satellite repeat database.
 
+> **See also.** This was an early prototype and is no longer developed. For most uses there are better tools:
+> - [cdet](https://github.com/ARU-life-sciences/cdet) finds centromeres, whether they are satellite arrays or transposon clusters, and can use Hi-C. On *Ailanthus altissima*, whose centromeres are transposon-based, cdet calls 31 of 32 while fw_regions calls 0 or 1.
+> - [mmsat](https://github.com/ARU-life-sciences/mmsat) finds tandem repeats of every period, with consensus monomers, higher-order repeats and families. `mmsat compare` compares satellites across genomes, and `--templates` names families after a FASTA of known satellites, which covers what `build_sat_db.py` and `search_sat_db.py` do here.
+
 ---
 
 ## Overview
@@ -206,3 +210,9 @@ The `-s` and `-m` flags are optional. Omit them for a simple entropy + CTW plot 
 ## Reference
 
 Melters, D.P. et al. (2013). Comparative analysis of tandem repeats from hundreds of species reveals unique insights into centromere evolution. *Genome Biology*, 14, R10.
+
+---
+
+## License
+
+MIT. See [LICENSE](LICENSE).
